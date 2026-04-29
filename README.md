@@ -106,7 +106,7 @@ INFO:     Uvicorn running on http://0.0.0.0:8000
 INFO:     Started reloader process
 ```
 
-✅ **Test it**: Open http://localhost:8000 in your browser — you should see the health check JSON.
+✅ **Test it**: Open http://localhost:5000 in your browser — you should see the health check JSON.
 
 ---
 
